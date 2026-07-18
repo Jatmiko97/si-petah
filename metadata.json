@@ -1,0 +1,6 @@
+{
+  "name": "Si-Petah",
+  "description": "Sistem Informasi Penerima Bantuan Perumahan - Dinas PUPR Kabupaten Fakfak. Mengintegrasikan Form Input, Database Penerima, dan WebGIS Dashboard interaktif.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
